@@ -24,9 +24,9 @@ MonoBehaviour:
   m_Scale: 1
   m_ReferenceDpi: 144
   m_FallbackDpi: 96
-  m_ReferenceResolution: {x: 600, y: 500}
+  m_ReferenceResolution: {x: 712, y: 400}
   m_ScreenMatchMode: 0
-  m_Match: 0
+  m_Match: 1
   m_SortingOrder: 0
   m_TargetDisplay: 0
   m_BindingLogLevel: 0
@@ -40,7 +40,7 @@ MonoBehaviour:
     m_MinAtlasSize: 64
     m_MaxAtlasSize: 4096
     m_MaxSubTextureSize: 64
-    m_ActiveFilters: 31
+    m_ActiveFilters: -1
   m_AtlasBlitShader: {fileID: 9101, guid: 0000000000000000f000000000000000, type: 0}
   m_DefaultShader: {fileID: 9100, guid: 0000000000000000f000000000000000, type: 0}
   m_RuntimeGaussianBlurShader: {fileID: 20300, guid: 0000000000000000f000000000000000, type: 0}
