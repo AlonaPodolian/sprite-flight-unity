@@ -1,9 +1,9 @@
 # Sprite Flight — Unity Learning Project
 
-A beginner 2D game made while following Unity Learn's [2D Beginner Game: Sprite Flight](https://learn.unity.com/course/2d-beginner-game-sprite-flight).
+A beginner 2D arcade game made while following Unity Learn's [2D Beginner Game: Sprite Flight](https://learn.unity.com/course/2d-beginner-game-sprite-flight).
 
-**Status:** In progress  
-**Current focus:** Building and publishing the game.
+**Status:** Published and tested on desktop and mobile  
+**Play the game:** [Sprite Flight on Unity Play](https://play.unity.com/en/games/18de6af4-b552-4ebc-ad62-2bcdf77e39a8/sprite-flight)
 
 This is a personal learning project.
 
@@ -18,6 +18,8 @@ This is a personal learning project.
 - Styled the score labels and Restart button, updated the game colors, and added background music on November 24, 2026.
 - Added thruster and explosion sound effects, animated the booster flame, and made obstacles gradually speed up on November 26, 2026.
 - Completed “Make your game compatible with mobile” and tested the controls in Unity Device Simulator on November 27, 2026.
+- Built and published the Web version on Unity Play on November 28, 2026.
+- Adjusted the mobile score layout, updated the published game, and tested it in a phone browser on November 28, 2026.
 
 ## Features
 
@@ -30,7 +32,7 @@ This is a personal learning project.
 - Animated booster flame and looping thruster sound while thrusting.
 - Explosion sound on collision.
 - Looping background music.
-- Compact mobile interface with the score and high score at the top and Restart centered.
+- Mobile-friendly score display and a centered Restart button after a collision.
 
 ## Controls
 
@@ -39,14 +41,9 @@ This is a personal learning project.
 - Avoid obstacles and the arena borders.
 - Select **Restart** after a collision to play again.
 
-## Next steps
-
-- Build and test a browser version of the game.
-- Publish the game.
-
 ## Credits
 
-- Based on the Unity Learn Sprite Flight course.
+- Based on the [Unity Learn Sprite Flight course](https://learn.unity.com/course/2d-beginner-game-sprite-flight).
 - Background music: `sfx-MusicEthereal.ogg`, provided in the course.
 - Thruster sound: `sfx-Thruster.ogg`, provided in the course.
 - Explosion sound: `sfx-Explosion.ogg`, provided in the course.
