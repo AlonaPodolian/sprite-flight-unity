@@ -325,7 +325,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerControlle
   scoreMultiplier: 10
-  thrustForce: 1
+  thrustForce: 8
+  maxMoveSpeed: 5
   uiDocument: {fileID: 599584514}
   explosionEffect: {fileID: 3122878130062395509, guid: e7dbfd370eb80784385e6f79effab016, type: 3}
   boosterFlame: {fileID: 1614919549}

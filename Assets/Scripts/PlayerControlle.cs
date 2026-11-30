@@ -11,6 +11,7 @@ public class PlayerControlle : MonoBehaviour
     private float score = 0f;
     public float scoreMultiplier = 10f;
     public float thrustForce = 1f;
+    public float maxMoveSpeed = 5f;
     Rigidbody2D rb;
     public UIDocument uiDocument;
     private Label scoreText;
@@ -40,8 +41,21 @@ public class PlayerControlle : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (gameOver) return;
+
         UpdateScore();
+    }
+
+    void FixedUpdate()
+    {
+        if (gameOver) return;
+
         MovePlayer();
+
+        rb.linearVelocity = Vector2.ClampMagnitude(
+            rb.linearVelocity,
+            maxMoveSpeed
+        );
     }
 
 
