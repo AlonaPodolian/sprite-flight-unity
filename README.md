@@ -21,6 +21,7 @@ This is a personal learning project.
 - Built and published the Web version on Unity Play on November 28, 2026.
 - Adjusted the mobile score layout, updated the published game, and tested it in a phone browser on November 28, 2026.
 - Added on-screen control instructions on November 30, 2026.
+- Improved player acceleration and added a maximum movement speed limit on November 30, 2026.
 
 ## Features
 
@@ -35,6 +36,7 @@ This is a personal learning project.
 - Looping background music.
 - Mobile-friendly score display and a centered Restart button after a collision.
 - On-screen instructions for mouse and touch controls.
+- Faster initial acceleration with a capped maximum movement speed.
 
 ## Controls
 
